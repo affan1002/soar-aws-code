@@ -1,0 +1,8 @@
+GuardDuty → EventBridge → Lambda → Response Router
+                                         |
+                    ┌────────────────────┼─────────────────┐
+                    ↓                    ↓                 ↓
+                S3 Handler          EC2 Handler       IAM Handler
+                    ↓                    ↓                 ↓
+              Isolate Bucket      Quarantine VM      Disable Keys
+              
